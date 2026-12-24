@@ -13,6 +13,8 @@
   "author": "Ryan",
   "license": "ISC",
   "dependencies": {
+    "dotenv": "^16.0.0",
+    "express": "^5.3.0",
     "moment": "^2.31.0"
   },
   "devDependencies": {
