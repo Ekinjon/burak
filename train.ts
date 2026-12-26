@@ -1,20 +1,38 @@
-// So'zlarni ketma-ketligini buzmasdan har bir so'zni alohida teskarisiga o'girib beradigan function tuzing.
+// // So'zlarni ketma-ketligini buzmasdan har bir so'zni alohida teskarisiga o'girib beradigan function tuzing.
 
-function reverseSentence(sentence: string) {
-    let words = sentence.split(" ");
-    let result = [];
+// function reverseSentence(sentence: string) {
+//     let words = sentence.split(" ");
+//     let result = [];
 
-    for (let i = 0; i < words.length; i++) {
-        let reversedWord = "";
+//     for (let i = 0; i < words.length; i++) {
+//         let reversedWord = "";
 
-        for (let j = words[i].length - 1; j >= 0; j--) {
-            reversedWord += words[i][j];
-        }
+//         for (let j = words[i].length - 1; j >= 0; j--) {
+//             reversedWord += words[i][j];
+//         }
 
-        result.push(reversedWord);
-    }
+//         result.push(reversedWord);
+//     }
 
-    return result.join(" ");
+//     return result.join(" ");
+// }
+
+// console.log(reverseSentence("we like coding!"));
+
+
+
+
+// TASK M
+
+// Array ichidagi har bir raqam uchun raqamning o'zi va 
+// uning kvadratidan tashkil topgan object hosil qilib qaytarsin.
+// Masalan: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, ...]
+
+function getSquareNumbers(arr: number[]) {
+    return arr.map((num) => ({
+        number: num,
+        square: num ** 2
+    }));
 }
 
-console.log(reverseSentence("we like coding!"));
+console.log(getSquareNumbers([1, 2, 3]));
