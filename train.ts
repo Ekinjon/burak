@@ -28,11 +28,18 @@
 // uning kvadratidan tashkil topgan object hosil qilib qaytarsin.
 // Masalan: getSquareNumbers([1, 2, 3]) return [{number: 1, square: 1}, ...]
 
-function getSquareNumbers(arr: number[]) {
-    return arr.map((num) => ({
-        number: num,
-        square: num ** 2
-    }));
+// function getSquareNumbers(arr: number[]) {
+//     return arr.map((num) => ({
+//         number: num,
+//         square: num ** 2
+//     }));
+// }
+
+// console.log(getSquareNumbers([1, 2, 3]));
+
+function palindromCheck(str: string): boolean {
+    return str === str.split("").reverse().join("");
 }
 
-console.log(getSquareNumbers([1, 2, 3]));
+console.log(palindromCheck("dad"));
+console.log(palindromCheck("hello"));
