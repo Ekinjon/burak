@@ -1,0 +1,1 @@
+export const Morgan_FORMAT = ':method :url  :response-time [:status] \n';
