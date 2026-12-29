@@ -37,9 +37,28 @@
 
 // console.log(getSquareNumbers([1, 2, 3]));
 
-function palindromCheck(str: string): boolean {
-    return str === str.split("").reverse().join("");
+// function palindromCheck(str: string): boolean {
+//     return str === str.split("").reverse().join("");
+// }
+
+// console.log(palindromCheck("dad"));
+// console.log(palindromCheck("hello"));
+
+
+function calculateSumOfNumbers(arr: unknown[]): number {
+    let sum = 0;
+
+    for (let i = 0; i < arr.length; i++) {
+        const value = arr[i];
+
+        if (typeof value === "number") {
+            sum += value;
+        }
+    }
+
+    return sum;
 }
 
-console.log(palindromCheck("dad"));
-console.log(palindromCheck("hello"));
+console.log(
+    calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])
+);
