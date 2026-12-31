@@ -45,20 +45,35 @@
 // console.log(palindromCheck("hello"));
 
 
-function calculateSumOfNumbers(arr: unknown[]): number {
-    let sum = 0;
+// function calculateSumOfNumbers(arr: unknown[]): number {
+//     let sum = 0;
 
-    for (let i = 0; i < arr.length; i++) {
-        const value = arr[i];
+//     for (let i = 0; i < arr.length; i++) {
+//         const value = arr[i];
 
-        if (typeof value === "number") {
-            sum += value;
-        }
+//         if (typeof value === "number") {
+//             sum += value;
+//         }
+//     }
+
+//     return sum;
+// }
+
+// console.log(
+//     calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])
+// );
+
+
+
+
+function objectToArray(obj: Record<string, number>) {
+    const result = [];
+
+    for (const key in obj) {
+        result.push([key, obj[key]]);
     }
 
-    return sum;
+    return result;
 }
 
-console.log(
-    calculateSumOfNumbers([10, "10", { son: 10 }, true, 35])
-);
+console.log(objectToArray({ a: 10, b: 20 }));
