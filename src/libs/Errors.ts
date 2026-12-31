@@ -6,14 +6,18 @@ export enum HttpCode {
     UNAUTHORIZED = 401,
     FORBIDDEN = 403,
     NOT_FOUND = 404,
-    INTERNAL_SERVER_ERROR = 500,
+    INTERNAL_SERVER_ERROR = 500
 }
 
 export enum Message {
-    SOMETHING_WENT_WRONG = "Something went wrong!",
-    NO_DATA_FOUND = "No data is found!",
-    CREATE_FAILED = "Create is failed!",
-    UPDATE_FAILED = "Update is failed!",
+    SOMETHING_WENT_WRONG = "Something went wrong",
+    NO_DATA_FOUND = "No data found!",
+    CREATE_FAILED = "Create failed!",
+    UPDATE_FAILED = "Update failed!",
+
+    USED_NICK_PHONE = "Nickname or phone number already in use!",
+    NO_MEMBER_NICK = "No member with this nickname!",
+    WRONG_PASSWORD = "Wrong password, please try again!",
 }
 
 class Errors extends Error {
