@@ -66,14 +66,21 @@
 
 
 
-function objectToArray(obj: Record<string, number>) {
-    const result = [];
+// function objectToArray(obj: Record<string, number>) {
+//     const result = [];
 
-    for (const key in obj) {
-        result.push([key, obj[key]]);
-    }
+//     for (const key in obj) {
+//         result.push([key, obj[key]]);
+//     }
 
-    return result;
+//     return result;
+// }
+
+// console.log(objectToArray({ a: 10, b: 20 }));
+
+
+function hasProperty(obj: object, key: string): boolean {
+    return obj.hasOwnProperty(key);
 }
 
-console.log(objectToArray({ a: 10, b: 20 }));
+console.log(hasProperty({ name: "BMW" }, "name"));
